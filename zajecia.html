@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zajęcia | IronPulse Gym</title>
+  <meta name="description" content="Zajęcia grupowe, trenerzy i grafik w IronPulse Gym: crossfit, joga, spinning, TRX.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/podstrony.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">IronPulse<span class="brand-dot">.</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Otwórz menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Start</a></li>
+          <li class="nav-item"><a class="nav-link active" href="zajecia.html" aria-current="page">Zajęcia</a></li>
+          <li class="nav-item"><a class="nav-link" href="cennik.html">Cennik</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Zajęcia i trenerzy</h1>
+        <p class="lead">Wybierz zajęcia dla siebie, a trenera dobierzemy do Twojego poziomu.</p>
+      </div>
+    </section>
+
+    <section id="rodzaje" class="section" aria-labelledby="rodzaje-tytul">
+      <div class="container">
+        <h2 id="rodzaje-tytul">Rodzaje zajęć</h2>
+        <div class="class-grid">
+          <article class="class-card">
+            <img src="img/crossfit.svg" alt="Uczestnicy zajęć crossfit podnoszą sztangi" width="800" height="500" loading="lazy">
+            <div class="class-body"><h3>Crossfit</h3><p>Intensywny trening całego ciała, 45 minut.</p></div>
+          </article>
+          <article class="class-card">
+            <img src="img/joga.svg" alt="Grupa wykonuje pozycję jogi na matach" width="800" height="500" loading="lazy">
+            <div class="class-body"><h3>Joga</h3><p>Mobilność, oddech i spokojniejsza głowa.</p></div>
+          </article>
+          <article class="class-card">
+            <img src="img/spinning.svg" alt="Sala spinningowa z rzędami rowerów" width="800" height="500" loading="lazy">
+            <div class="class-body"><h3>Spinning</h3><p>Interwały do muzyki. Spalisz do 600 kcal.</p></div>
+          </article>
+          <article class="class-card">
+            <img src="img/trx.svg" alt="Ćwiczenia z taśmami TRX" width="800" height="500" loading="lazy">
+            <div class="class-body"><h3>TRX</h3><p>Siła i stabilizacja na taśmach, dla każdego poziomu.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="trenerzy" class="section section-dark" aria-labelledby="trenerzy-tytul">
+      <div class="container">
+        <h2 id="trenerzy-tytul">Nasi trenerzy</h2>
+        <div class="trainers">
+          <article class="trainer">
+            <img src="img/trener-1.svg" alt="Portret trenera Marka Wiśniewskiego" width="800" height="500" loading="lazy">
+            <h3>Marek Wiśniewski</h3><p>Crossfit, trening siłowy</p>
+          </article>
+          <article class="trainer">
+            <img src="img/trener-2.svg" alt="Portret trenerki Anny Kowalskiej" width="800" height="500" loading="lazy">
+            <h3>Anna Kowalska</h3><p>Joga, mobilność</p>
+          </article>
+          <article class="trainer">
+            <img src="img/trener-3.svg" alt="Portret trenerki Oli Nowak" width="800" height="500" loading="lazy">
+            <h3>Ola Nowak</h3><p>Spinning, TRX</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="grafik" class="section" aria-labelledby="grafik-tytul">
+      <div class="container">
+        <h2 id="grafik-tytul">Grafik zajęć</h2>
+        <div class="table-responsive">
+          <table class="table schedule">
+            <caption>Tygodniowy grafik zajęć grupowych (poniedziałek–piątek)</caption>
+            <thead><tr><th scope="col">Godzina</th><th scope="col">Pon</th><th scope="col">Wt</th><th scope="col">Śr</th><th scope="col">Czw</th><th scope="col">Pt</th></tr></thead>
+            <tbody>
+          <tr><th scope="row">7:00</th><td>Crossfit</td><td>Joga</td><td>Crossfit</td><td>TRX</td><td>Spinning</td></tr>
+          <tr><th scope="row">12:00</th><td>TRX</td><td>Spinning</td><td>Joga</td><td>Crossfit</td><td>TRX</td></tr>
+          <tr><th scope="row">17:30</th><td>Spinning</td><td>Crossfit</td><td>TRX</td><td>Joga</td><td>Crossfit</td></tr>
+          <tr><th scope="row">19:00</th><td>Joga</td><td>TRX</td><td>Spinning</td><td>Spinning</td><td>Joga</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section aria-labelledby="f-adres">
+        <h2 id="f-adres" class="h5">Adres</h2>
+        <address>ul. Przykładowa 12<br>31-000 Kraków<br><a href="tel:+48123456789">+48 123 456 789</a></address>
+      </section>
+      <section aria-labelledby="f-godz">
+        <h2 id="f-godz" class="h5">Godziny otwarcia</h2>
+        <p>Pon–Pt: 6:00–23:00<br>Sob–Nie: 8:00–20:00</p>
+      </section>
+      <section aria-labelledby="f-social">
+        <h2 id="f-social" class="h5">Znajdź nas</h2>
+        <ul class="list-unstyled">
+          <li><a href="https://www.instagram.com/">Instagram</a></li>
+          <li><a href="https://www.facebook.com/">Facebook</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="footer-copy">&copy; 2026 IronPulse Gym. Projekt szkolny, Techniki WWW.</p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

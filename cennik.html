@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cennik | IronPulse Gym</title>
+  <meta name="description" content="Karnety IronPulse Gym: Basic, Standard i Premium. Porównaj pakiety i wybierz swój.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/podstrony.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">IronPulse<span class="brand-dot">.</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Otwórz menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Start</a></li>
+          <li class="nav-item"><a class="nav-link" href="zajecia.html">Zajęcia</a></li>
+          <li class="nav-item"><a class="nav-link active" href="cennik.html" aria-current="page">Cennik</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Cennik</h1>
+        <p class="lead">Trzy pakiety, bez umowy na rok. Płacisz miesiąc po miesiącu.</p>
+      </div>
+    </section>
+
+    <section id="pakiety" class="section" aria-labelledby="pakiety-tytul">
+      <div class="container">
+        <h2 id="pakiety-tytul">Wybierz pakiet</h2>
+        <div class="plans">
+          <article class="plan">
+            <h3>Basic</h3>
+            <p class="plan-price"><span>99</span> zł / mies.</p>
+            <ul><li>Siłownia w dni robocze do 16:00</li><li>Szafka na dzień</li><li>Bez opłaty wpisowej</li></ul>
+            <a class="btn btn-outline-dark" href="kontakt.html#formularz">Wybieram Basic</a>
+          </article>
+          <article class="plan plan-featured">
+            <h3>Standard</h3>
+            <p class="plan-price"><span>149</span> zł / mies.</p>
+            <ul><li>Siłownia 6:00–23:00</li><li>8 zajęć grupowych miesięcznie</li><li>Plan treningowy na start</li></ul>
+            <a class="btn btn-signal" href="kontakt.html#formularz">Wybieram Standard</a>
+          </article>
+          <article class="plan">
+            <h3>Premium</h3>
+            <p class="plan-price"><span>219</span> zł / mies.</p>
+            <ul><li>Siłownia bez ograniczeń</li><li>Zajęcia grupowe bez limitu</li><li>Sauna i trening personalny</li></ul>
+            <a class="btn btn-outline-dark" href="kontakt.html#formularz">Wybieram Premium</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="porownanie" class="section section-dark" aria-labelledby="porownanie-tytul">
+      <div class="container">
+        <h2 id="porownanie-tytul">Porównanie pakietów</h2>
+        <div class="table-responsive">
+          <table class="table compare">
+            <caption>Co zawiera każdy pakiet</caption>
+            <thead><tr><th scope="col">Zakres</th><th scope="col">Basic</th><th scope="col">Standard</th><th scope="col">Premium</th></tr></thead>
+            <tbody>
+            <tr><th scope="row">Wstęp na siłownię</th><td>Pon–Pt 6:00–16:00</td><td>6:00–23:00</td><td>6:00–23:00</td></tr>
+            <tr><th scope="row">Zajęcia grupowe</th><td>Brak</td><td>8 miesięcznie</td><td>Bez limitu</td></tr>
+            <tr><th scope="row">Sauna</th><td>Brak</td><td>Brak</td><td>Tak</td></tr>
+            <tr><th scope="row">Trening personalny</th><td>Brak</td><td>Brak</td><td>1 w miesiącu</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="pytania" class="section" aria-labelledby="pytania-tytul">
+      <div class="container container-narrow">
+        <h2 id="pytania-tytul">Najczęstsze pytania</h2>
+        <div class="accordion" id="faq">
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq0" aria-expanded="true" aria-controls="faq0">Czy karnet można zamrozić?</button></h3>
+            <div id="faq0" class="accordion-collapse collapse show" data-bs-parent="#faq"><div class="accordion-body">Tak. Każdy karnet możesz zamrozić na maksymalnie 30 dni w roku, np. na czas urlopu lub choroby.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">Czy muszę podpisywać umowę na rok?</button></h3>
+            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Nie. Wszystkie karnety są miesięczne i możesz zrezygnować w dowolnym momencie.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">Czy mogę przyjść na trening próbny?</button></h3>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Tak, pierwszy trening jest bezpłatny. Zapisz się przez formularz na stronie kontaktowej.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section aria-labelledby="f-adres">
+        <h2 id="f-adres" class="h5">Adres</h2>
+        <address>ul. Przykładowa 12<br>31-000 Kraków<br><a href="tel:+48123456789">+48 123 456 789</a></address>
+      </section>
+      <section aria-labelledby="f-godz">
+        <h2 id="f-godz" class="h5">Godziny otwarcia</h2>
+        <p>Pon–Pt: 6:00–23:00<br>Sob–Nie: 8:00–20:00</p>
+      </section>
+      <section aria-labelledby="f-social">
+        <h2 id="f-social" class="h5">Znajdź nas</h2>
+        <ul class="list-unstyled">
+          <li><a href="https://www.instagram.com/">Instagram</a></li>
+          <li><a href="https://www.facebook.com/">Facebook</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="footer-copy">&copy; 2026 IronPulse Gym. Projekt szkolny, Techniki WWW.</p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
